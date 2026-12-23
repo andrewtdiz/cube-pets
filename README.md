@@ -4,7 +4,7 @@
 
 Inspired by [Kenney's Cube Pets](https://kenney.nl/assets/cube-pets) (CC0). Every model here was built from scratch.
 
-![Pets jumping and dancing](docs/moves.webp)
+![Pets waving and dancing](docs/moves.webp)
 
 - **45 animals** with 22 moves each, from Wave and Dance to Sneeze
 - **Shader eyes** that look around, blink and shift with the camera
