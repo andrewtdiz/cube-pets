@@ -1,0 +1,5 @@
+{
+  "title": "Cube Pets",
+  "entry": "main.ts",
+  "bake": ["models/row1.ts", "models/row2.ts", "models/row3.ts", "models/row4.ts", "models/row5.ts", "models/emotes.ts"]
+}

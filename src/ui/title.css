@@ -1,0 +1,18 @@
+html { font-size: min(100vw / 80, 100vh / 45); }
+
+.move {
+    position: absolute;
+    left: 3rem;
+    bottom: 2.4rem;
+    font-family: sans-serif;
+    font-size: 3.4rem;
+    font-weight: 700;
+    line-height: 1;
+    color: #ffffff;
+    white-space: nowrap;
+    transform-origin: 0% 100%;
+    pointer-events: none;
+}
+
+.move .edge { color: #000000; -webkit-text-stroke: 0.7rem #000000; }
+.move .face { position: absolute; left: 0; top: 0; }
