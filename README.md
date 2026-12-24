@@ -12,7 +12,7 @@ Inspired by [Kenney's Cube Pets](https://kenney.nl/assets/cube-pets) (CC0). Ever
 
 ## Bake and run
 
-Made with Clay 0.5.4. From this folder:
+Needs Clay 0.5.7 or newer. From this folder:
 
 ```sh
 clay run
